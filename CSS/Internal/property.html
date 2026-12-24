@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Properties Playground</title>
+
+<style>
+
+    /* GENERAL PAGE STYLING */
+
+    * {
+        font-family: Arial;
+    }
+
+    body {
+        margin: 0;
+        padding: 25px;
+        background: #f1f5f9;
+        color: #1e293b;
+    }
+
+    h1 {
+        text-align: center;
+        color: #4338ca;
+        
+    }
+
+    .intro {
+        text-align: center;
+        margin-bottom: 35px;
+    }
+
+    .container {
+        max-width: 1100px;
+        margin: auto;
+    }
+
+    .card {
+        background: white;
+        padding: 25px;
+        margin-bottom: 25px;
+        border-radius: 12px;
+        box-shadow: 0 3px 12px #00000012;
+    }
+
+    .card h2 {
+        color: #4338ca;
+    }
+
+    .example {
+        background: #e0e7ff;
+        padding: 12px;
+        margin-top: 15px;
+        border: 2px dashed #6366f1;
+    }
+
+    .explanation {
+        background: #f8fafc;
+        padding: 15px;
+        border-left: 4px solid #4338ca;
+        margin-top: 15px;
+        line-height: 1.7;
+    }
+
+    .code {
+        background: #1e293b;
+        color: #a7f3d0;
+        padding: 12px;
+        border-radius: 6px;
+        overflow-x: auto;
+    }
+
+
+    /* --------------------------------
+       TOPIC 1: MAX-HEIGHT
+    -------------------------------- */
+
+    .topic-1 {
+        max-height: 350px;
+        overflow: auto;
+        text-align: center;
+    }
+
+    .long-content {
+        background: #bfdbfe;
+        padding: 15px;
+        line-height: 1.8;
+        
+    }
+
+
+    /* --------------------------------
+       TOPIC 2: INLINE-SIZE
+    -------------------------------- */
+
+    .topic-2 {
+        inline-size:25rem;
+        background: #bbf7d0;
+        padding: 15px;
+        border: 3px solid #16a34a;
+        text-align: center;
+    }
+
+
+    /* --------------------------------
+       TOPIC 3: BLOCK-SIZE
+    -------------------------------- */
+
+    .topic-3 {
+        block-size: 12rem;
+        background: #fde68a;
+        border: 3px solid #d97706;
+        padding: 15px;
+        font-weight: bold;
+        text-align:center
+    }
+
+
+    /* --------------------------------
+       TOPIC 4: ASPECT-RATIO
+    -------------------------------- */
+
+    .topic-4 {
+        aspect-ratio: 16 / 9;
+        width: 100%;
+        max-width: 500px;
+        background: #fbcfe8;
+        border: 3px solid #db2777;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+
+    /* --------------------------------
+       TOPIC 5: BOX-SIZING
+    -------------------------------- */
+
+    .box-demo {
+        width: 250px;
+        height: 150px;
+        padding: 20px;
+        border: 10px solid #7c3aed;
+        margin: 15px;
+    }
+
+    .topic-5 {
+        box-sizing: border-box;
+        background: #ddd6fe;
+    }
+
+    .content-box {
+        box-sizing: content-box;
+        background: #fce7f3;
+    }
+
+    .box-container {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .box-label {
+        font-weight: bold;
+        margin-left: 15px;
+    }
+
+    .note {
+        color: #475569;
+        font-size: 15px;
+    }
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>CSS Properties Playground</h1>
+
+<p class="intro">
+    Learn 5 important CSS properties with practical examples.
+</p>
+
+
+<!-- TOPIC 1 -->
+
+<section class="card">
+
+    <h2>1. max-height</h2>
+
+    <p>
+        The max-height property specifies the maximum height
+        an element is allowed to occupy.
+    </p>
+
+    <div class="example topic-1">
+
+        <div class="long-content">
+
+            <h3>Understanding Maximum Height</h3>
+
+            <p>
+                This is the first paragraph. CSS max-height
+                controls the maximum vertical size of an element.
+            </p>
+
+            <p>
+                This is the second paragraph. Even if the content
+                becomes longer, the element will not grow beyond
+                its maximum height of 300 pixels.
+            </p>
+
+            <p>
+                This is the third paragraph. Since we have applied
+                overflow: auto, a scrollbar appears when the
+                content exceeds the available height.
+            </p>
+
+            <p>
+                This is the fourth paragraph. You can scroll
+                inside this box to read the remaining content.
+            </p>
+
+            <p>
+                This is the fifth paragraph. The content continues
+                but the maximum height remains limited.
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="code">
+        max-height: 300px;<br>
+        overflow: auto;
+    </div>
+
+    <div class="explanation">
+
+        <strong>What happens here?</strong>
+
+        <ul>
+            <li>The box can grow up to 300px in height.</li>
+            <li>It cannot grow beyond its maximum height.</li>
+            <li>Additional content creates a scrollbar.</li>
+            <li>You can scroll inside the box to see the content.</li>
+        </ul>
+
+        <strong>Real-life applications:</strong>
+
+        <p>
+            Chat windows, notification panels, dropdown menus
+            and comment sections.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- TOPIC 2 -->
+
+<section class="card">
+
+    <h2>2. inline-size</h2>
+
+    <p>
+        The inline-size property controls the size of an element
+        along the inline direction.
+    </p>
+
+    <div class="example">
+
+        <div class="topic-2">
+
+            <h3>Inline Size Example</h3>
+
+            <p>
+                This box has an inline-size of 20rem.
+                In a normal horizontal writing mode,
+                this controls its width.
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="code">
+        inline-size: 20rem;
+    </div>
+
+    <div class="explanation">
+
+        <strong>What happens here?</strong>
+
+        <ul>
+            <li>20rem sets the size along the inline axis.</li>
+            <li>In English horizontal writing, inline means horizontal.</li>
+            <li>Therefore, the box gets a width of 20rem.</li>
+            <li>With the default root font size of 16px, 20rem = 320px.</li>
+        </ul>
+
+        <strong>Real-life applications:</strong>
+
+        <p>
+            Website layouts, navigation bars, form fields
+            and responsive content sections.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- TOPIC 3 -->
+
+<section class="card">
+
+    <h2>3. block-size</h2>
+
+    <p>
+        The block-size property controls the size of an element
+        along the block direction.
+    </p>
+
+    <div class="example">
+
+        <div class="topic-3">
+
+            <h3>Block Size Example</h3>
+
+            <p>
+                This box has a block-size of 12rem.
+                In a normal horizontal writing mode,
+                this controls its height.
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="code">
+        block-size: 12rem;
+    </div>
+
+    <div class="explanation">
+
+        <strong>What happens here?</strong>
+
+        <ul>
+            <li>12rem determines the block-axis size.</li>
+            <li>In normal horizontal writing, block means vertical.</li>
+            <li>Therefore, the box gets a height of 12rem.</li>
+            <li>12rem is normally equal to 192px.</li>
+        </ul>
+
+        <strong>Real-life applications:</strong>
+
+        <p>
+            Banners, content sections, cards, image containers
+            and fixed-height panels.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- TOPIC 4 -->
+
+<section class="card">
+
+    <h2>4. aspect-ratio</h2>
+
+    <p>
+        The aspect-ratio property controls the proportional
+        relationship between an element's width and height.
+    </p>
+
+    <div class="example">
+
+        <div class="topic-4">
+
+            <h3>16 : 9 Ratio</h3>
+
+        </div>
+
+    </div>
+
+    <div class="code">
+        aspect-ratio: 16 / 9;
+    </div>
+
+    <div class="explanation">
+
+        <strong>What happens here?</strong>
+
+        <ul>
+            <li>The ratio between width and height is 16:9.</li>
+            <li>When width is 320px, height becomes 180px.</li>
+            <li>When width is 500px, height becomes 281.25px.</li>
+            <li>The browser calculates the other dimension automatically when it is auto-sized.</li>
+        </ul>
+
+        <strong>Real-life applications:</strong>
+
+        <p>
+            YouTube video thumbnails, image galleries,
+            video players and responsive cards.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- TOPIC 5 -->
+
+<section class="card">
+
+    <h2>5. box-sizing</h2>
+
+    <p>
+        The box-sizing property determines how the browser
+        calculates an element's total width and height.
+    </p>
+
+    <div class="box-container">
+
+        <div>
+
+            <p class="box-label">content-box</p>
+
+            <div class="box-demo content-box">
+
+                <strong>Content Box</strong>
+
+                <p>
+                    Width: 250px
+                    <br>
+                    Padding: 20px
+                    <br>
+                    Border: 10px
+                </p>
+
+            </div>
+
+        </div>
+
+        <div>
+
+            <p class="box-label">border-box</p>
+
+            <div class="box-demo topic-5">
+
+                <strong>Border Box</strong>
+
+                <p>
+                    Width: 250px
+                    <br>
+                    Padding: 20px
+                    <br>
+                    Border: 10px
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="code">
+        box-sizing: border-box;
+    </div>
+
+    <div class="explanation">
+
+        <strong>What happens here?</strong>
+
+        <p>
+            We are comparing two boxes with exactly the same
+            width, height, padding and border.
+        </p>
+
+        <strong>content-box:</strong>
+
+        <ul>
+            <li>Width = 250px</li>
+            <li>Padding = 40px (left + right)</li>
+            <li>Border = 20px (left + right)</li>
+            <li>Total width = 310px</li>
+        </ul>
+
+        <strong>border-box:</strong>
+
+        <ul>
+            <li>Total width = 250px</li>
+            <li>Padding and border are included in the width.</li>
+            <li>Content area = 190px.</li>
+        </ul>
+
+        <strong>Real-life applications:</strong>
+
+        <p>
+            Almost every modern website uses border-box
+            to make layouts easier to control.
+        </p>
+
+    </div>
+
+</section>
+
+
+<h2 style="text-align:center;color:#4338ca;">
+    End of CSS Practical
+</h2>
+
+<p style="text-align:center;">
+    Practice these five properties by changing their values
+    and observing the differences.
+</p>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,9 @@
+count=12
+rate=2.5
+city="mysuru"
+passed=True
+result=None
+print(type(rate))
+print(type(count))
+print(type(passed))
+print(type(result))

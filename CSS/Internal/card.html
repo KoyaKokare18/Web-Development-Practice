@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Sizing Lab</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            padding: 2rem;
+            font-family: system-ui, sans-serif;
+            background: #eef2ff;
+        }
+        .card {
+            width: 80%;
+            min-width: 16rem;
+            max-width: 36rem;
+            min-height: 12rem;
+            height: auto;
+            margin-inline: auto;
+            padding: 1.5rem;
+            background: white;
+            border: 2px solid #6436e4;
+            border-radius: 1rem;
+            color: rgb(155, 110, 136);
+        }
+        .card h1{
+            margin-top: 0;
+            font-size: 1.5rem;
+            text-align: center;
+
+        }
+        h1{
+            color: black;
+        }
+        p{
+            color:brown;
+        }
+
+
+
+    </style>
+</head>
+<body>
+    <main class="card">
+        <h1>A flexible card</h1>
+        <p>Resize the browser window , then add more text to see the card grow</p>
+    </main>
+</body>
+</html>

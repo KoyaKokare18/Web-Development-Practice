@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="HTML practice webpage">
+    <title>HTML Practice Page</title>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>My HTML Practice Page</h1>
+        <p>Learning HTML from basic to advanced</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#about">About</a> |
+        <a href="#skills">Skills</a> |
+        <a href="#marks">Marks</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <hr>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2>About Me</h2>
+
+            <figure>
+                <img
+                    src="https://www.msn.com/en-in/sports/cricket/enjoying-my-game-since-i-lost-my-captaincy-rohit-sharma-shuts-down-future-noise-after-179-run-blitzkrieg/ar-AA2jHFZu?uxmode=ruby&cvid=6b235dddc2db4716ad55d062b5732c0a&ocid=edgntpruby&pc=U531&ei=10" width="400" height="400"
+                    alt="Student profile placeholder">
+>
+                <figcaption>My Profile Photo</figcaption>
+            </figure>
+
+            <p>
+                Hello! I am learning
+                <strong>HTML</strong>,
+                <em>CSS</em>, and JavaScript.
+            </p>
+
+            <p>
+                I want to become a
+                <mark>Full Stack Developer</mark>.
+            </p>
+        </section>
+
+        <hr>
+
+        <!-- Skills Section -->
+        <section id="skills">
+            <h2>My Skills</h2>
+
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+            </ul>
+
+            <h3>Learning Order</h3>
+
+            <ol>
+                <li>Learn HTML</li>
+                <li>Learn CSS</li>
+                <li>Learn JavaScript</li>
+            </ol>
+        </section>
+
+        <hr>
+
+        <!-- Marks Section -->
+        <section id="marks">
+            <h2>My Marks</h2>
+
+            <table border="1">
+                <caption>Student Marks</caption>
+
+                <thead>
+                    <tr>
+                        <th>Subject</th>
+                        <th>Marks</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>HTML</td>
+                        <td>90</td>
+                    </tr>
+                    <tr>
+                        <td>CSS</td>
+                        <td>85</td>
+                    </tr>
+                    <tr>
+                        <td>JavaScript</td>
+                        <td>88</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <!-- Multimedia Section -->
+        <section>
+            <h2>Multimedia</h2>
+
+            <h3>Audio</h3>
+            <audio controls>
+                <source src="" type="audio/mpeg">
+                Your browser does not support audio.
+            </audio>
+
+            <h3>Video</h3>
+            <video controls width="400">
+                <source src="" type="video/mp4">
+                Your browser does not support video.
+            </video>
+        </section>
+
+        <hr>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <form action="#" method="post">
+
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <br><br>
+
+                <label for="course">Course:</label>
+                <select id="course" name="course">
+                    <option value="html">HTML</option>
+                    <option value="css">CSS</option>
+                    <option value="js">JavaScript</option>
+                </select>
+
+                <br><br>
+
+                <label for="message">Message:</label>
+                <br>
+                <textarea id="message" name="message" rows="4" cols="30"></textarea>
+
+                <br><br>
+
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 My HTML Practice Page</p>
+    </footer>
+
+</body>
+</html>
